@@ -7,20 +7,20 @@ import bibHero from '../../image/bibHero.jpg'
 const slides = [
   {
     image: bibHero,
-    title: "Le bon combat",
-    text: "voir notre chaîne YouTube.",
+    title: "Le bon combat tv",
+    text: "Chaque combat a une histoire, chaque blessure peut devenir un témoignage et chaque épreuve peut être le point de départ d'une restauration par la grâce de Dieu. ",
     cta: " ",
     link: "https://www.youtube.com/@VOTRE-CHAINE",
   },
   {
     image: bibHero,
-    title: "Notre savoir-faire",
-    text: "Une plateforme d'évangelisation, de prière.",
+    title: "Nos programmes et engagements ",
+    text: " À travers des émissions d'édification, des enseignements bibliques, des moments de prière et des ressources chrétiennes, nous vous accompagnons dans votre marche avec Christ.",
   },
   {
     image: bibHero,
     title: "Contactez-nous",
-    text: "Et votre troisième message.",
+    text: "Vous traversez une épreuve ? Vous avez besoin de prière, d'écoute ou souhaitez partager votre témoignage ? Nous sommes à votre écoute. Ne gardez pas votre combat pour vous. ",
   },
 ];
 
@@ -30,7 +30,7 @@ const slides = [
       <img src={s.image} className="d-block w-100" alt={s.title} />
 
       <div className="carousel-caption">
-        <h1 className="display-4 fw-bold">{s.title}</h1>
+        <h1 className="display-5 fw-bold">{s.title}</h1>
         <p className="lead">{s.text}</p>
 
         {s.cta && (

@@ -9,6 +9,7 @@ import BuyModal from '../Inc/BuyModal'
 import { useState } from "react";
 
 
+
 // Chaque livre a ses propres informations
 const books = [
     {
@@ -55,6 +56,12 @@ const Librairie = () => {
             </section>
 
             <section>
+            
+           
+
+
+
+
                 <div className='container'>
                     <div className='row'>
                         <div className='col-md-12 text-center'>

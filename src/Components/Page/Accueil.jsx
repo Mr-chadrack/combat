@@ -12,6 +12,7 @@ import BannerCta from '../Inc/BannerCta'
 import DonateModal from '../Inc/DonaModal'
 import { useState } from "react";
 import { Link } from 'react-router-dom'
+import Priere from '../Inc/Priere'
 
 const Accueil = () => {
         const [open, setOpen] = useState(false);
@@ -57,6 +58,7 @@ const Accueil = () => {
                     </div>
                 </div>
             </section>
+            <Priere />
             <DonateModal
                 open={open}
                 onClose={() => setOpen(false)}
