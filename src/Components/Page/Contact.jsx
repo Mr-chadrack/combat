@@ -18,7 +18,7 @@ const Contact = () => {
                 </div>
 
             </div>
-             <section className="py-5">
+             <section id ="Contact" className="py-5">
                  <ContactForm />
              </section>
         </div>

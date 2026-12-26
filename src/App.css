@@ -1,33 +1,37 @@
-
-.section{
-    padding-top: 10px;
-    padding-bottom: 10px;
-}
-.main-heading{
-    color: #212529;
+.section {
+  padding-top: 10px;
+  padding-bottom: 10px;
 }
 
-.underline{
-    height: 04px;
-    width: 4rem;
-    background-color: #15336b;
-    margin-top: 10px;
-    margin-bottom: 10px;
-    
+.main-heading {
+  color: #212529;
 }
+
+.underline {
+  height: 04px;
+  width: 4rem;
+  background-color: #15336b;
+  margin-top: 10px;
+  margin-bottom: 10px;
+
+}
+
 .btn-link {
-    background-color: #15336b;
-    text-decoration: none;
-    color: #FFF;
+  background-color: #15336b;
+  text-decoration: none;
+  color: #FFF;
 }
-.cimp{
-    color: #15336b;
+
+.cimp {
+  color: #15336b;
 }
-.bgImp{
-    background-color: #fbfbfb;
+
+.bgImp {
+  background-color: #fbfbfb;
 }
-.navbar-color{
-    color: #17356b;
+
+.navbar-color {
+  color: #17356b;
 }
 
 
@@ -38,8 +42,8 @@
   background: #fff;
   padding-bottom: 4rem;
 }
- 
- 
+
+
 /* ----- Carte du formulaire (chevauche le bandeau) ----- */
 .combat-card {
   position: relative;
@@ -50,7 +54,7 @@
   border-radius: 32px;
   box-shadow: 0 12px 40px rgba(79, 97, 150, 0.12);
 }
- 
+
 .combat-input {
   display: block;
   width: 100%;
@@ -64,21 +68,21 @@
   outline: none;
   transition: box-shadow 0.2s ease;
 }
- 
+
 .combat-input::placeholder {
   color: #b5b9c6;
   font-size: 0.8rem;
 }
- 
+
 .combat-input:focus {
   box-shadow: 0 0 0 3px rgba(23, 44, 107, 0.2);
 }
- 
+
 .combat-textarea {
   min-height: 340px;
   resize: vertical;
 }
- 
+
 /* ----- Bouton ----- */
 .combat-submit {
   min-width: 150px;
@@ -92,16 +96,16 @@
   cursor: pointer;
   transition: transform 0.2s ease, opacity 0.2s ease;
 }
- 
+
 .combat-submit:hover:not(:disabled) {
   transform: translateY(-2px);
 }
- 
+
 .combat-submit:disabled {
   opacity: 0.7;
   cursor: wait;
 }
- 
+
 
 /* ----- Erreurs Formspree ----- */
 .combat-error {
@@ -139,12 +143,21 @@
   text-align: center;
   font-size: 0.85rem;
 }
- 
-.combat-msg-ok { color: #1c7c3a; }
-.combat-msg-error { color: #c0392b; }
- 
+
+.combat-msg-ok {
+  color: #1c7c3a;
+}
+
+.combat-msg-error {
+  color: #c0392b;
+}
+
 @media (max-width: 575.98px) {
-  .combat-card { margin-left: 0.5rem; margin-right: 0.5rem; padding: 1.2rem; }
+  .combat-card {
+    margin-left: 0.5rem;
+    margin-right: 0.5rem;
+    padding: 1.2rem;
+  }
 }
 
 
@@ -383,29 +396,67 @@
 }
 
 .btn-navy {
-    --bs-btn-color: #fff;
-    --bs-btn-bg: #15336b;
-    --bs-btn-border-color: #15336b;
-    --bs-btn-hover-color: #fff;
-    --bs-btn-hover-bg: #0f2551;
-    --bs-btn-hover-border-color: #0f2551;
-    --bs-btn-active-color: #fff;
-    --bs-btn-active-bg: #0b1c3d;
-    --bs-btn-active-border-color: #0b1c3d;
-    --bs-btn-disabled-color: #fff;
-    --bs-btn-disabled-bg: #15336b;
-    --bs-btn-disabled-border-color: #15336b;
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #15336b;
+  --bs-btn-border-color: #15336b;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #0f2551;
+  --bs-btn-hover-border-color: #0f2551;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #0b1c3d;
+  --bs-btn-active-border-color: #0b1c3d;
+  --bs-btn-disabled-color: #fff;
+  --bs-btn-disabled-bg: #15336b;
+  --bs-btn-disabled-border-color: #15336b;
 
-    padding: 0.7rem 2.2rem;
-    border-radius: 10px;
-    font-size: 0.9rem;
-    box-shadow: 4px 6px 12px rgba(21, 51, 107, 0.35);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  padding: 0.7rem 2.2rem;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  box-shadow: 4px 6px 12px rgba(21, 51, 107, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .btn-navy:hover:not(:disabled) {
-    transform: translateY(-2px);
-    box-shadow: 4px 9px 16px rgba(21, 51, 107, 0.4);
+  transform: translateY(-2px);
+  box-shadow: 4px 9px 16px rgba(21, 51, 107, 0.4);
+}
+
+/* Card-formation*/
+
+.Card-formation {
+  position: relative;
+  overflow: hidden;      /* coupe les bords qui débordent */
+  isolation: isolate;    /* garde les calques à l'intérieur de la carte */
+  min-height: 350px;
+  color: #fff;
+}
+
+/* La photo floutée */
+.Card-formation::before {
+  content: "";
+  position: absolute;
+  inset: -12px;          /* évite les bords clairs dus au flou */
+  background: url('./image/somb.jpg') center / cover no-repeat;
+  filter: blur(5px);
+  z-index: -2;
+}
+
+/* Le voile de couleur, net, par-dessus la photo */
+.Card-formation::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(28, 30, 31, 0.9), rgba(243, 247, 251, 0.1));
+  z-index: -1;
+}
+
+.Card-formation h2 {
+  color: #ffffff;
+}
+
+.Card-formation p {
+
+  max-width: 560px;
 }
 
 /* MaisonDePriere.css (à importer dans le composant ou dans ton CSS global) */
@@ -435,6 +486,7 @@
   border-radius: 8px;
   border: none;
 }
+
 .btn-primary-bc:hover {
   background: #0f3460;
   color: #fff;
@@ -489,11 +541,9 @@
   top: 0;
   width: 60%;
   height: 40%;
-  background: repeating-linear-gradient(
-    -70deg,
-    #0b2447 0 2px,
-    transparent 2px 10px
-  );
+  background: repeating-linear-gradient(-70deg,
+      #0b2447 0 2px,
+      transparent 2px 10px);
   z-index: 0;
 }
 
