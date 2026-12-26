@@ -1,7 +1,6 @@
 import React from 'react'
 import Slider from '../Inc/Slider'
 import HeroSlide from '../Inc/HeroSlide'
-import CardsSection from '../Inc/cardsSection'
 import Structure from '../Inc/Structure'
 import Formation from "../Page/Formation";
 import Abouts from '../Inc/Abouts'

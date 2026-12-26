@@ -1,7 +1,7 @@
 import React from 'react'
 import Footer from '../Inc/Footer'
 import Abouts from '../Inc/Abouts'
-import CardsSection from '../Inc/cardsSection'
+
 import Tittle from '../Inc/Tittle'
 
 const Aprops = () => {

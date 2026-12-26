@@ -1,5 +1,5 @@
 import React from 'react'
-import CardsSection from '../Inc/cardsSection'
+
 import Footer from '../Inc/Footer'
 import Tittle from '../Inc/Tittle'
 import CardArticle from '../Inc/CardArticle'
